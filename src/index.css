@@ -1016,21 +1016,56 @@ img {
   font-size: 13.5px;
   line-height: 1.65;
   overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(96, 165, 250, 0.28) transparent;
 }
 
-.line-numbers {
+.editor-body::-webkit-scrollbar {
+  height: 6px;
+}
+
+.editor-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.editor-body::-webkit-scrollbar-thumb {
+  background: rgba(96, 165, 250, 0.28);
+  border-radius: var(--radius-full);
+}
+
+.editor-body::-webkit-scrollbar-thumb:hover {
+  background: rgba(96, 165, 250, 0.45);
+}
+
+.code-lines {
+  width: 100%;
+  min-width: 0;
+}
+
+.code-line {
   display: flex;
-  flex-direction: column;
-  padding: 0 14px 0 18px;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.line-num {
+  flex-shrink: 0;
+  width: 46px;
+  padding: 0 12px 0 14px;
   color: #3B4B63;
   user-select: none;
   text-align: right;
   border-right: 1px solid rgba(32, 45, 66, 0.4);
 }
 
-.code-area {
-  padding: 0 20px;
+.line-code {
+  flex: 1;
+  min-width: 0;
+  padding: 0 18px;
   color: #D1D5DB;
+  font-family: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 /* Syntax Highlighting */
@@ -2453,6 +2488,26 @@ img {
 
   .mockup-body {
     padding: 16px;
+  }
+
+  .editor-top-bar {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 12px;
+  }
+
+  .editor-body {
+    font-size: 11.5px;
+    padding: 14px 0;
+  }
+
+  .line-num {
+    width: 36px;
+    padding: 0 8px 0 10px;
+  }
+
+  .line-code {
+    padding: 0 12px;
   }
 
   .secondary-card-content,
