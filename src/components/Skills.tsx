@@ -4,6 +4,7 @@ interface TechItem {
   name: string
   spec: string
   icon: string
+  invertOnDark?: boolean
 }
 
 interface SkillCategory {
@@ -51,7 +52,7 @@ const skillCategories: SkillCategory[] = [
       { name: 'Spring Boot 3', spec: 'Enterprise Microservices & REST', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg' },
       { name: 'Spring Security', spec: 'JWT Auth & Role-Based Access', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg' },
       { name: 'Node.js', spec: 'Asynchronous Event-Driven Runtime', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg' },
-      { name: 'Express.js', spec: 'RESTful Middleware Routing', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg' },
+      { name: 'Express.js', spec: 'RESTful Middleware Routing', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg', invertOnDark: true },
       { name: 'REST APIs', spec: 'Contract Design & Clean Endpoints', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg' },
     ],
   },
@@ -74,7 +75,7 @@ const skillCategories: SkillCategory[] = [
     skills: [
       { name: 'Docker', spec: 'Containerization & Multi-Stage Builds', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg' },
       { name: 'GitHub Actions', spec: 'Automated CI/CD Workflows', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg' },
-      { name: 'Vercel', spec: 'Edge Deployment & Serverless CI', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg' },
+      { name: 'Vercel', spec: 'Edge Deployment & Serverless CI', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg', invertOnDark: true },
       { name: 'Git & GitHub', spec: 'Branching, PRs, Trunk Workflows', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg' },
       { name: 'Postman', spec: 'API Test Suites & Mock Testing', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg' },
     ],
@@ -134,7 +135,7 @@ export default function Skills() {
                           width="24"
                           height="24"
                           loading="lazy"
-                          className="tech-tile-icon"
+                          className={`tech-tile-icon ${s.invertOnDark ? 'invert-dark' : ''}`}
                           onError={(e) => {
                             // Fallback to placeholder if devicon is unreachable
                             ;(e.target as HTMLElement).style.display = 'none'
