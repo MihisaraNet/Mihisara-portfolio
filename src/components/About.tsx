@@ -123,31 +123,64 @@ export default function About() {
 
                 {/* Editor Code Content with Line Numbers */}
                 <div className="editor-body">
-                  <div className="line-numbers" aria-hidden="true">
-                    {Array.from({ length: 18 }, (_, i) => (
-                      <span key={i + 1}>{i + 1}</span>
+                  <div className="code-lines" role="region" aria-label="engineer.ts source code">
+                    {[
+                      <>
+                        <span className="c-keyword">import</span> {'{'} <span className="c-type">SoftwareEngineer</span> {'}'} <span className="c-keyword">from</span> <span className="c-str">'@sliit/faculty-computing'</span>;
+                      </>,
+                      null,
+                      <>
+                        <span className="c-keyword">export const</span> <span className="c-var">isula</span>: <span className="c-type">SoftwareEngineer</span> = {'{'}
+                      </>,
+                      <>
+                        {'  '}<span className="c-prop">name</span>: <span className="c-str">"Isula Mihisara"</span>,
+                      </>,
+                      <>
+                        {'  '}<span className="c-prop">role</span>: <span className="c-str">"Full-Stack &amp; DevOps Intern Candidate"</span>,
+                      </>,
+                      <>
+                        {'  '}<span className="c-prop">degree</span>: <span className="c-str">"BSc (Hons) in Information Technology"</span>,
+                      </>,
+                      <>
+                        {'  '}<span className="c-prop">institution</span>: <span className="c-str">"SLIIT (Year 3, Semester 2)"</span>,
+                      </>,
+                      <>
+                        {'  '}<span className="c-prop">location</span>: <span className="c-str">"Colombo, Sri Lanka 🇱🇰"</span>,
+                      </>,
+                      <>
+                        {'  '}<span className="c-prop">status</span>: <span className="c-str">"Available for Internships"</span>,
+                      </>,
+                      <>
+                        {'  '}<span className="c-prop">backend</span>: [<span className="c-str">"Java"</span>, <span className="c-str">"Spring Boot"</span>, <span className="c-str">"Node.js"</span>],
+                      </>,
+                      <>
+                        {'  '}<span className="c-prop">frontend</span>: [<span className="c-str">"React"</span>, <span className="c-str">"TypeScript"</span>, <span className="c-str">"Next.js"</span>],
+                      </>,
+                      <>
+                        {'  '}<span className="c-prop">devOps</span>: [<span className="c-str">"Docker"</span>, <span className="c-str">"GitHub Actions"</span>, <span className="c-str">"AWS"</span>],
+                      </>,
+                      <>
+                        {'  '}<span className="c-prop">databases</span>: [<span className="c-str">"MySQL"</span>, <span className="c-str">"MongoDB"</span>, <span className="c-str">"PostgreSQL"</span>],
+                      </>,
+                      <>
+                        {'  '}<span className="c-prop">shippedProjects</span>: <span className="c-str">"6+"</span>,
+                      </>,
+                      <>
+                        {'  '}<span className="c-prop">phone</span>: <span className="c-str">"+94 76 033 8655"</span>,
+                      </>,
+                      <>
+                        {'  '}<span className="c-prop">email</span>: <span className="c-str">"mihisara.me@gmail.com"</span>
+                      </>,
+                      <>{'}'};</>,
+                    ].map((content, idx) => (
+                      <div key={idx + 1} className="code-line">
+                        <span className="line-num" aria-hidden="true">
+                          {idx + 1}
+                        </span>
+                        <code className="line-code">{content ?? '\u00A0'}</code>
+                      </div>
                     ))}
                   </div>
-                  <pre className="code-area">
-                    <code>
-                      <span className="c-keyword">import</span> {'{'} <span className="c-type">SoftwareEngineer</span> {'}'} <span className="c-keyword">from</span> <span className="c-str">'@sliit/faculty-computing'</span>;{'\n\n'}
-                      <span className="c-keyword">export const</span> <span className="c-var">isula</span>: <span className="c-type">SoftwareEngineer</span> = {'{'}{'\n'}
-                      {'  '}<span className="c-prop">name</span>: <span className="c-str">"Isula Mihisara"</span>,{'\n'}
-                      {'  '}<span className="c-prop">role</span>: <span className="c-str">"Full-Stack &amp; DevOps Intern Candidate"</span>,{'\n'}
-                      {'  '}<span className="c-prop">degree</span>: <span className="c-str">"BSc (Hons) in Information Technology"</span>,{'\n'}
-                      {'  '}<span className="c-prop">institution</span>: <span className="c-str">"SLIIT (Year 3, Semester 2)"</span>,{'\n'}
-                      {'  '}<span className="c-prop">location</span>: <span className="c-str">"Colombo, Sri Lanka 🇱🇰"</span>,{'\n'}
-                      {'  '}<span className="c-prop">status</span>: <span className="c-str">"Available for Internships"</span>,{'\n'}
-                      {'  '}<span className="c-prop">backend</span>: [<span className="c-str">"Java"</span>, <span className="c-str">"Spring Boot"</span>, <span className="c-str">"Node.js"</span>],{'\n'}
-                      {'  '}<span className="c-prop">frontend</span>: [<span className="c-str">"React"</span>, <span className="c-str">"TypeScript"</span>, <span className="c-str">"Next.js"</span>],{'\n'}
-                      {'  '}<span className="c-prop">devOps</span>: [<span className="c-str">"Docker"</span>, <span className="c-str">"GitHub Actions"</span>, <span className="c-str">"AWS"</span>],{'\n'}
-                      {'  '}<span className="c-prop">databases</span>: [<span className="c-str">"MySQL"</span>, <span className="c-str">"MongoDB"</span>, <span className="c-str">"PostgreSQL"</span>],{'\n'}
-                      {'  '}<span className="c-prop">shippedProjects</span>: <span className="c-str">"6+"</span>,{'\n'}
-                      {'  '}<span className="c-prop">phone</span>: <span className="c-str">"+94 76 033 8655"</span>,{'\n'}
-                      {'  '}<span className="c-prop">email</span>: <span className="c-str">"mihisara.me@gmail.com"</span>{'\n'}
-                      {'}'};
-                    </code>
-                  </pre>
                 </div>
 
                 {/* Editor Footer Status Bar */}
