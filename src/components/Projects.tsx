@@ -64,7 +64,7 @@ const projects: ProjectItem[] = [
     title: 'StudyNova — AI-Powered Student Productivity Companion',
     subtitle: 'Spring Boot Backend on AWS EC2 with Google Gemini Pro API',
     timeline: 'Apr 2026 – Jun 2026',
-    context: 'Solo Engineering Project',
+    context: 'Solo Project',
     problem:
       'Undergraduates struggle to balance complex coursework, assignment revisions, and upcoming exam timelines with static calendar tools.',
     contribution:
@@ -103,16 +103,16 @@ const projects: ProjectItem[] = [
     tier: 'grid',
     category: 'backend',
     categories: ['backend'],
-    title: 'RideLink — Microservices Ride-Hailing Backend Platform',
-    subtitle: '4 Autonomous Spring Boot Services, Database-per-Service & Docker Compose',
-    timeline: 'Aug 2026 – Sep 2026',
-    context: 'SLIIT | IT3130 – Application Development ',
+    title: 'RideLink — Modular Microservices Ride-Hailing Backend Platform',
+    subtitle: 'Modular Ride-Hailing Backend Platform',
+    timeline: 'Sep 2026 – Oct 2026',
+    context: 'SLIIT | 4-Member Team',
     problem:
-      'Ride-hailing ecosystems require decoupled services for auth, driver telematics, trip dispatching, and payments to avoid single points of failure and support independent scalability.',
+      'Ride-hailing ecosystems require decoupled services for auth, driver telematics, trip dispatching, and payments to avoid tight coupling and support independent scaling and CI/CD.',
     contribution:
-      'Architected 4 autonomous Spring Boot microservices (Account: 8081, Driver: 8082, Ride: 8083, Fare: 8084) using database-per-service pattern with MongoDB, non-blocking RestClient communication, and Docker Compose orchestration.',
-    desc: 'Enterprise-grade microservices ride-hailing backend engineered with Java 21, Spring Boot, MongoDB, and Docker Compose orchestration across 4 autonomous services.',
-    tags: ['Java 21', 'Spring Boot 3', 'Microservices', 'MongoDB', 'Docker Compose', 'Spring Security', 'JWT', 'REST APIs', 'OpenAPI 3', 'GitHub Actions CI'],
+      'Built 4 autonomous Spring Boot 4 microservices (Account: 8081, Driver & Vehicle: 8082, Ride Management: 8083, Fare & Payment: 8084) with isolated MongoDB 7.0 databases, stateless JWT auth, automated driver dispatch, Docker Compose orchestration, and path-filtered GitHub Actions CI.',
+    desc: 'A containerized ride-hailing backend built with Java 21, Spring Boot, and MongoDB using four autonomous microservices, stateless JWT auth, automated driver dispatch, and path-filtered GitHub Actions CI.',
+    tags: ['Java 21', 'Spring Boot 4', 'Spring Security', 'MongoDB', 'JWT', 'Docker', 'Docker Compose', 'GitHub Actions', 'OpenAPI'],
     github: 'https://github.com/MihisaraNet/RideLink_AD_IT3130',
     statsLabel: '4 Microservices • Docker Compose',
     mockupType: 'ridelink',
@@ -127,7 +127,7 @@ const projects: ProjectItem[] = [
     title: 'CampusTrace — Full-Stack Lost & Found Platform',
     subtitle: 'Verified Ownership Workflows with Cloudinary Media Pipeline',
     timeline: 'Apr 2026 – Jun 2026',
-    context: 'Solo Engineering Project',
+    context: 'Solo Project',
     problem:
       'University campuses lack a secure, unified verification hub to report lost belongings and validate ownership before handover.',
     contribution:
