@@ -1226,6 +1226,47 @@ img {
   border-bottom: 1px solid var(--border-subtle);
 }
 
+.project-summary {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.projects-faq {
+  border-top: 1px solid var(--border-color);
+  margin-top: 64px;
+  padding-top: 48px;
+}
+
+.projects-faq-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.projects-faq-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+
+.projects-faq-item h3 {
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.projects-faq-item p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
 /* Category Filter Tabs */
 .project-filters {
   display: flex;
@@ -2350,6 +2391,10 @@ img {
   }
 
   .grid-projects-row {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-faq-list {
     grid-template-columns: 1fr;
   }
 

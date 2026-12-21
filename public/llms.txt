@@ -43,12 +43,12 @@ Isula Mihisara is actively seeking internship and junior engineering opportuniti
 - **Key Features**: Daily study routine tracking, interactive revision charts, exam countdowns, cloud sync.
 - **Repository**: https://github.com/MihisaraNet/StudyNova
 
-### LayerForge 3D — Custom 3D Printing Marketplace (Ceylon-3D)
+### LayerForge 3D — Custom 3D Printing E-Commerce Platform
 - **Problem**: Makers and clients lack a streamlined system to submit custom 3D models and calculate material costs online.
 - **Solution**: Created an online service platform featuring automated 3D file pricing calculators, material selections, and order status dashboards.
 - **Technologies**: React Native, Node.js, Express, MongoDB, Expo, JWT.
 - **Key Features**: 3D STL file upload support, material selection (PLA/ABS/Resin), automated price quoting, admin order tracker.
-- **Repository**: https://github.com/MihisaraNet/Ceylon-3D
+- **Repository**: https://github.com/MihisaraNet/LayerForge3D
 - **Live Demo**: https://layerforge3d.vercel.app
 
 ### MediCare — Enterprise Pharmacy Management System

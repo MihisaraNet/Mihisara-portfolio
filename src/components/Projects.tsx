@@ -266,6 +266,7 @@ export default function Projects() {
 
                   <h3 className="featured-title">{featured.title}</h3>
                   <p className="featured-subtitle">{featured.subtitle}</p>
+                  <p className="project-summary">{featured.desc}</p>
 
                   <div className="project-detail-box">
                     <div className="detail-row">
@@ -383,6 +384,7 @@ export default function Projects() {
                     <h3 className="card-title">{p.title}</h3>
                     <p className="card-subtitle">{p.subtitle}</p>
 
+                    <p className="project-summary">{p.desc}</p>
                     <p className="card-desc">{p.contribution}</p>
 
                     <div className="tech-badge-cloud">
@@ -471,6 +473,7 @@ export default function Projects() {
                   <div className="grid-card-body">
                     <span className="grid-card-context">{p.context}</span>
                     <h3 className="grid-card-title">{p.title}</h3>
+                    <p className="project-summary">{p.desc}</p>
                     <p className="grid-card-desc">{p.contribution}</p>
 
                     <div className="tech-badge-cloud compact">
@@ -503,6 +506,33 @@ export default function Projects() {
             ))}
           </div>
         )}
+
+        <section className="projects-faq" aria-labelledby="projects-faq-heading">
+          <h2 id="projects-faq-heading" className="section-title">Software Project FAQs</h2>
+          <div className="projects-faq-list">
+            <article className="projects-faq-item">
+              <h3>What kinds of software projects has Isula Mihisara built?</h3>
+              <p>
+                Isula Mihisara has built full-stack web and mobile applications, including a 3D printing platform,
+                a student productivity app, a pharmacy management system, a lost-and-found platform, and a
+                microservices ride-hailing backend.
+              </p>
+            </article>
+            <article className="projects-faq-item">
+              <h3>What technologies does Isula use in these projects?</h3>
+              <p>
+                His projects use Java and Spring Boot, React and React Native, TypeScript, Node.js and Express,
+                MongoDB, MySQL, Docker, and GitHub Actions.
+              </p>
+            </article>
+            <article className="projects-faq-item">
+              <h3>Where can I see the project source code?</h3>
+              <p>
+                Each project card links to its GitHub repository. The LayerForge 3D project also links to its live demo.
+              </p>
+            </article>
+          </div>
+        </section>
       </div>
     </section>
   )
