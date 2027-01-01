@@ -107,5 +107,5 @@ npm run preview
 
 ---
 <p align="right">
-  <sub>© 2026 Isula Mihisara. All Rights Reserved.</sub>
+  <sub>© 2027 Isula Mihisara. All Rights Reserved.</sub>
 </p>
